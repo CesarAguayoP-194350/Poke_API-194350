@@ -1,0 +1,11 @@
+<fragment
+    android:id="@+id/locationFragment"
+    android:name="com.example.pokeapi194350.ui.location.LocationFragment"
+    android:label="Locations"
+    tools:layout="@layout/fragment_location" />
+
+<fragment
+    android:id="@+id/machinesFragment"
+    android:name="com.example.pokeapi194350.ui.machines.MachinesFragment"
+    android:label="Machines"
+    tools:layout="@layout/fragment_machines" />
